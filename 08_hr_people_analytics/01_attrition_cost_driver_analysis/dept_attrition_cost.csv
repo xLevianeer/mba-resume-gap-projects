@@ -1,0 +1,6 @@
+dept,headcount,attr_rate_pct,avg_sal,leavers,est_replacement_cost_m
+Engineering,302,12.3,95125.24503311259,37,2.64
+Finance,147,17.0,68763.65986394558,25,1.29
+HR,129,10.1,67912.5503875969,13,0.66
+Operations,338,9.8,68705.89349112425,33,1.7
+Sales,284,16.2,83824.92957746479,46,2.89

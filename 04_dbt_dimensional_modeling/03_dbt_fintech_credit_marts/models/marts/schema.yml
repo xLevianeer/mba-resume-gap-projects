@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: mart_grade_spreads
+    description: "Gold business mart powering executive BI dashboards"
+    columns:
+      - name: "loan_grade"
+        tests:
+          - not_null
+          - unique

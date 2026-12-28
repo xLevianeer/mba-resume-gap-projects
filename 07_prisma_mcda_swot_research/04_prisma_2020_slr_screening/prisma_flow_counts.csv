@@ -1,0 +1,8 @@
+prisma_stage,count
+Records Identified (Scopus/WoS/IEEE),340
+Duplicates Removed,84
+Title/Abstract Screened,256
+Excluded at Abstract,174
+Full-Text Assessed,82
+Excluded (No EVRP/Metrics),68
+Core Studies Included,14

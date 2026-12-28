@@ -1,0 +1,5 @@
+,Unit_Price,Lead_Time_Days,Defect_PPM,Resilience,TOPSIS_Score,Rank
+Vendor C (Premium SLA),112,6,70,9.1,0.8895,1
+Vendor D (Dual-Local),103,9,150,9.4,0.8018,2
+Vendor B (Balanced),98,12,210,8.4,0.6474,3
+Vendor A (Low Cost),92,22,480,6.2,0.1095,4

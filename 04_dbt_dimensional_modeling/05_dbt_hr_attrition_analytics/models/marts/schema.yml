@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: mart_dept_attrition
+    description: "Gold business mart powering executive BI dashboards"
+    columns:
+      - name: "department"
+        tests:
+          - not_null
+          - unique

@@ -1,0 +1,11 @@
+name: 'retail_star_dbt'
+version: '1.0.0'
+config-version: 2
+profile: 'snowflake_prod'
+model-paths: ["models"]
+models:
+  retail_star_dbt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,13 @@
+{
+  "job_name": "watermark_partition",
+  "engine": "Matillion ETL for Snowflake",
+  "components": [
+    "S3 Load",
+    "SQL Validator",
+    "Assert RowCount > 0",
+    "Snowflake Merge",
+    "SNS Notify"
+  ],
+  "schedule": "cron(0 2 * * ? *)",
+  "sla_minutes": 15
+}

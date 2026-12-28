@@ -1,0 +1,42 @@
+{
+  "project": "BI-RETENTION",
+  "sprint": "Sprint 14 (2 Weeks)",
+  "velocity_target_pts": 34,
+  "issues": [
+    {
+      "key": "BI-101",
+      "type": "Epic",
+      "summary": "SaaS Churn Propensity Deployment",
+      "points": 13,
+      "status": "In Progress"
+    },
+    {
+      "key": "BI-102",
+      "type": "Story",
+      "summary": "Build Snowflake MRR waterfall view",
+      "points": 5,
+      "status": "Done"
+    },
+    {
+      "key": "BI-103",
+      "type": "Story",
+      "summary": "Add dbt unique/not_null tests on customer_id",
+      "points": 3,
+      "status": "Done"
+    },
+    {
+      "key": "BI-104",
+      "type": "Story",
+      "summary": "Publish Tableau NRR dashboard & UAT sign-off",
+      "points": 8,
+      "status": "To Do"
+    },
+    {
+      "key": "BI-105",
+      "type": "Bug",
+      "summary": "Handle blank TotalCharges for tenure=0 accounts",
+      "points": 5,
+      "status": "Done"
+    }
+  ]
+}

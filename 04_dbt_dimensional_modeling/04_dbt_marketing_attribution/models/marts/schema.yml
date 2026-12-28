@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: mart_channel_roi
+    description: "Gold business mart powering executive BI dashboards"
+    columns:
+      - name: "channel"
+        tests:
+          - not_null
+          - unique

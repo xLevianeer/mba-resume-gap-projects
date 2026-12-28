@@ -1,0 +1,16 @@
+-- Snowflake Project 05: Warehouse Credit Cost Governance & Anomaly Watch
+CREATE OR REPLACE RESOURCE MONITOR RM_ANALYTICS_MONTHLY
+  WITH CREDIT_QUOTA = 250 FREQUENCY = MONTHLY START_TIMESTAMP = IMMEDIATELY
+  TRIGGERS ON 75 PERCENT DO NOTIFY
+           ON 95 PERCENT DO SUSPEND
+           ON 105 PERCENT DO SUSPEND_IMMEDIATE;
+
+ALTER WAREHOUSE WH_BI_S SET RESOURCE_MONITOR = RM_ANALYTICS_MONTHLY;
+
+-- Credit burn attribution by warehouse & day (30-day lookback)
+SELECT DATE_TRUNC('DAY', start_time) AS usage_day, warehouse_name,
+       ROUND(SUM(credits_used), 2) AS total_credits,
+       ROUND(SUM(credits_used) * 3.00, 2) AS est_cost_usd_at_3
+FROM SNOWFLAKE.ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY
+WHERE start_time >= DATEADD('DAY', -30, CURRENT_TIMESTAMP())
+GROUP BY 1, 2 ORDER BY 1 DESC, 3 DESC;
